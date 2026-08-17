@@ -4,7 +4,7 @@
 A user reports their printer isn't showing up on their computer. As the support tech, I would use Windows Quick Assist to remotely connect, view their screen, and troubleshoot the printer connection.
 
 ## Tool Used
-**Windows Quick Assist** — built into Windows 10/11, no additional install required. Commonly used for quick remote support sessions without needing third-party software like TeamViewer.
+**Windows Quick Assist** built into Windows 10/11, no additional install required. Commonly used for quick remote support sessions without needing third-party software like TeamViewer.
 
 ## Step 1: Initiating a Remote Session
 As the support tech, I opened Quick Assist and selected "Give assistance," which generates a one-time security code for the user to enter on their end. This code-based approach ensures the connection is consensual and secure the session can't start without the user actively sharing the code.
